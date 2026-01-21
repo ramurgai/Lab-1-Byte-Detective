@@ -6,7 +6,7 @@ import java.io.*;
  * Practice reading raw bytes from a file using FileInputStream.
  * Complete the methods below to read, interpret, and analyze binary data.
  *
- * @author [Your Name]
+ * @author Rahul Murgai
  */
 public class ByteDetective {
 
@@ -102,6 +102,7 @@ public class ByteDetective {
                 // TODO: But use String.format("%02X ", byteValue) for display
                 System.out.print(String.format("%02X", currentByte) + " ");
             }
+            System.out.println();
         } 
         catch (FileNotFoundException e) {
             System.err.println("Error: your file could not be found - " + MYSTERY_FILE);
@@ -257,4 +258,5 @@ public class ByteDetective {
         System.out.println("=== Lab Complete! ===");
         System.out.println("Review your output and discuss the questions in README.md");
     }
+
 }
